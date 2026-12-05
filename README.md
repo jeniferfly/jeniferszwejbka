@@ -75,7 +75,7 @@ I believe thoughtful systems, reusable components, and well-crafted documentatio
 ## 📫 Let's Connect
 
 - [LinkedIn](https://www.linkedin.com/in/jeniferx/)
-- [Engage](https://connecting-ideas-gallery.netlify.app/)
+- [Contact](https://connecting-ideas-gallery.netlify.app/)
 - [About.Me](https://about.me/jeniferszwejbka)
 
 ---
