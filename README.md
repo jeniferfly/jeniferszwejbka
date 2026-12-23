@@ -72,10 +72,8 @@ I believe thoughtful systems, reusable components, and well-crafted documentatio
 
 ---
 
-### Website
-🌐 [Personal Website](https://jeniferszwejbka.netlify.app) 
-
-### Certifications
+## 💼 Professional Profile
+🌐 [Personal Website](https://jeniferszwejbka.netlify.app) <br>
 🏅 [Google AI Fundamentals](https://google-ai-credential.netlify.app/)
 
 ---
