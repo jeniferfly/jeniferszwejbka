@@ -64,7 +64,7 @@ A growing component library focused on creating polished, reusable interactions 
 
 ---
 
-## 💭 Design Philosophy
+## 🧭 Design Philosophy
 
 > **Build once. Improve forever.**
 
@@ -73,7 +73,10 @@ I believe thoughtful systems, reusable components, and well-crafted documentatio
 ---
 
 ## 💼 Professional Profile
-🌐 [Personal Website](https://jeniferszwejbka.netlify.app) <br>
+
+> **Connecting ideas through design.**
+
+🌐 [Explore My Work](https://jeniferszwejbka.netlify.app) <br>
 🏅 [Google AI Fundamentals](https://google-ai-credential.netlify.app/)
 
 ---
