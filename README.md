@@ -1,5 +1,5 @@
 # Jenifer Szwejbka
-Design Systems • Brand Strategy • AI Workflows • UX/UI • Interactive Experiences
+Design Systems • Brand Strategy • AI Workflows • Creative Technology • Interactive Experiences
 
 ---
 
@@ -69,6 +69,17 @@ A growing component library focused on creating polished, reusable interactions 
 > **Build once. Improve forever.**
 
 I believe thoughtful systems, reusable components, and well-crafted documentation make great design scalable.
+
+---
+
+### Brand Guidelines
+🔷 [Brand Style Guide](https://personal-brand-guidelines.netlify.app/)
+
+### Website
+🌐 [Personal Website](https://jeniferszwejbka.netlify.app) 
+
+### Certifications
+🏅 [Google AI Fundamentals](https://google-ai-credential.netlify.app/)
 
 ---
 
