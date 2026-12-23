@@ -72,9 +72,6 @@ I believe thoughtful systems, reusable components, and well-crafted documentatio
 
 ---
 
-### Brand Guidelines
-🔷 [Brand Style Guide](https://personal-brand-guidelines.netlify.app/)
-
 ### Website
 🌐 [Personal Website](https://jeniferszwejbka.netlify.app) 
 
